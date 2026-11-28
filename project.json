@@ -1,9 +1,9 @@
 {
-    "export_name": "untitled-otome-game",
+    "export_name": "camp-chrysalis",
     "version": "0.1",
     "project_path": "UtitledOtomeGame",
     "itch_user": "marmadilemanteater",
-    "itch_project_stub": "trans-otome-jam",
+    "itch_project_stub": "camp-chrysalis",
     "channel_prefix": "dev-",
     "enable_build": 1,
     "enable_publish": 1
