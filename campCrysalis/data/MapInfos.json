@@ -5,6 +5,6 @@ null,
 {"id":3,"expanded":true,"name":"CaveTilesetTest","order":5,"parentId":0,"scrollX":1130,"scrollY":658.5,"quick":false},
 {"id":4,"expanded":true,"name":"Cave","order":6,"parentId":3,"scrollX":1130,"scrollY":658.5,"quick":false},
 {"id":5,"expanded":false,"name":"Intro","order":7,"parentId":0,"scrollX":1130,"scrollY":658.5,"quick":false},
-{"id":6,"expanded":false,"name":"Forest","order":4,"parentId":7,"scrollX":1138,"scrollY":1378.5,"quick":false},
+{"id":6,"expanded":false,"name":"Forest","order":4,"parentId":7,"scrollX":1130,"scrollY":678.5,"quick":false},
 {"id":7,"expanded":true,"name":"Campsite","order":3,"parentId":2,"scrollX":1130,"scrollY":658.5,"quick":false}
 ]
