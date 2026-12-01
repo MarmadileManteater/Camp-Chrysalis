@@ -3,7 +3,7 @@
     "main": "index.html",
     "chromium-args": "--force-color-profile=srgb",
     "window": {
-        "title": "",
+        "title": "Camp Chrysalis",
         "width": 936,
         "height": 624,
         "position": "center",
