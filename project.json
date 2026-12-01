@@ -1,10 +1,10 @@
 {
     "export_name": "camp-chrysalis",
-    "version": "0.1",
+    "version": "1.0",
     "project_path": "campCrysalis",
     "itch_user": "marmadilemanteater",
     "itch_project_stub": "camp-chrysalis",
-    "channel_prefix": "dev-",
+    "channel_prefix": "",
     "enable_build": 1,
     "enable_publish": 1
 }
